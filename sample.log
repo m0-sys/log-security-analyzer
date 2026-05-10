@@ -1,0 +1,20 @@
+2026-05-10 08:12:01 INFO User admin logged in from 192.168.1.10
+2026-05-10 08:15:32 WARNING Failed login attempt for user admin from 192.168.1.105
+2026-05-10 08:15:33 WARNING Failed login attempt for user admin from 192.168.1.105
+2026-05-10 08:15:34 WARNING Failed login attempt for user admin from 192.168.1.105
+2026-05-10 08:15:35 WARNING Failed login attempt for user admin from 192.168.1.105
+2026-05-10 08:15:36 WARNING Failed login attempt for user admin from 192.168.1.105
+2026-05-10 08:20:11 INFO User john logged in from 192.168.1.20
+2026-05-10 08:45:00 ERROR Unauthorized access attempt to /admin from 192.168.1.200
+2026-05-10 09:00:01 INFO Backup completed successfully
+2026-05-10 09:15:22 WARNING Failed login attempt for user root from 10.0.0.15
+2026-05-10 09:15:23 WARNING Failed login attempt for user root from 10.0.0.15
+2026-05-10 09:15:24 WARNING Failed login attempt for user root from 10.0.0.15
+2026-05-10 10:00:00 ERROR Port scan detected from 45.33.32.156
+2026-05-10 10:00:01 ERROR Port scan detected from 45.33.32.156
+2026-05-10 10:30:45 INFO User john logged out
+2026-05-10 11:00:00 WARNING Unusual login time detected for user admin from 192.168.1.10
+2026-05-10 11:05:10 ERROR SQL injection attempt detected from 185.220.101.45
+2026-05-10 12:00:00 INFO System health check passed
+2026-05-10 13:00:00 ERROR Malware signature detected in file upload from 192.168.1.55
+2026-05-10 14:00:00 INFO User admin logged out

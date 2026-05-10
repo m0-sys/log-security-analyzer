@@ -1,0 +1,102 @@
+============================================================
+          LOG FILE SECURITY ANALYSIS REPORT
+          Generated: 2026-05-10 18:33:21
+============================================================
+
+[SUMMARY]
+  Total threats detected : 14
+  Critical   : 2
+  High       : 11
+  Medium     : 1
+
+[BRUTE FORCE ATTACKS CONFIRMED]
+  IP: 192.168.1.105 (Unknown) — 5 failed attempts — BLOCK RECOMMENDED
+  IP: 10.0.0.15 (Unknown) — 3 failed attempts — BLOCK RECOMMENDED
+
+[THREAT DETAILS]
+
+  Severity : High
+  Threat   : Brute Force
+  Source   : 192.168.1.105 (Unknown)
+  Log      : 2026-05-10 08:15:32 WARNING Failed login attempt for user admin from 192.168.1.105
+
+  Severity : High
+  Threat   : Brute Force
+  Source   : 192.168.1.105 (Unknown)
+  Log      : 2026-05-10 08:15:33 WARNING Failed login attempt for user admin from 192.168.1.105
+
+  Severity : High
+  Threat   : Brute Force
+  Source   : 192.168.1.105 (Unknown)
+  Log      : 2026-05-10 08:15:34 WARNING Failed login attempt for user admin from 192.168.1.105
+
+  Severity : High
+  Threat   : Brute Force
+  Source   : 192.168.1.105 (Unknown)
+  Log      : 2026-05-10 08:15:35 WARNING Failed login attempt for user admin from 192.168.1.105
+
+  Severity : High
+  Threat   : Brute Force
+  Source   : 192.168.1.105 (Unknown)
+  Log      : 2026-05-10 08:15:36 WARNING Failed login attempt for user admin from 192.168.1.105
+
+  Severity : High
+  Threat   : Unauthorized
+  Source   : 192.168.1.200 (Unknown)
+  Log      : 2026-05-10 08:45:00 ERROR Unauthorized access attempt to /admin from 192.168.1.200
+
+  Severity : High
+  Threat   : Brute Force
+  Source   : 10.0.0.15 (Unknown)
+  Log      : 2026-05-10 09:15:22 WARNING Failed login attempt for user root from 10.0.0.15
+
+  Severity : High
+  Threat   : Brute Force
+  Source   : 10.0.0.15 (Unknown)
+  Log      : 2026-05-10 09:15:23 WARNING Failed login attempt for user root from 10.0.0.15
+
+  Severity : High
+  Threat   : Brute Force
+  Source   : 10.0.0.15 (Unknown)
+  Log      : 2026-05-10 09:15:24 WARNING Failed login attempt for user root from 10.0.0.15
+
+  Severity : High
+  Threat   : Port Scan
+  Source   : 45.33.32.156 (scanme.nmap.org)
+  Log      : 2026-05-10 10:00:00 ERROR Port scan detected from 45.33.32.156
+
+  Severity : High
+  Threat   : Port Scan
+  Source   : 45.33.32.156 (scanme.nmap.org)
+  Log      : 2026-05-10 10:00:01 ERROR Port scan detected from 45.33.32.156
+
+  Severity : Medium
+  Threat   : Unusual Login
+  Source   : 192.168.1.10 (Unknown)
+  Log      : 2026-05-10 11:00:00 WARNING Unusual login time detected for user admin from 192.168.1.10
+
+  Severity : Critical
+  Threat   : Sql Injection
+  Source   : 185.220.101.45 (tor-exit-45.for-privacy.net)
+  Log      : 2026-05-10 11:05:10 ERROR SQL injection attempt detected from 185.220.101.45
+
+  Severity : Critical
+  Threat   : Malware
+  Source   : 192.168.1.55 (Unknown)
+  Log      : 2026-05-10 13:00:00 ERROR Malware signature detected in file upload from 192.168.1.55
+
+[RECOMMENDATIONS]
+  - Implement account lockout after 3 failed login attempts
+  - Enable multi-factor authentication
+  - Review and tighten firewall rules
+  - Consider deploying an IDS/IPS system
+  - Audit all database queries for parameterization
+  - Deploy a Web Application Firewall (WAF)
+  - Quarantine affected systems immediately
+  - Run a full endpoint security scan
+  - Review login time policies
+  - Notify affected users and verify legitimacy
+
+============================================================
+END OF REPORT
+============================================================
